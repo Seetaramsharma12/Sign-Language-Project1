@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Language Recognition AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="glass-container">
+        <header>
+            <h1>Sign Language <span class="accent">AI</span></h1>
+            <p>Real-time Hand Gesture Recognition</p>
+        </header>
+
+        <div class="content-grid">
+            <div class="video-section">
+                <div class="video-container">
+                    <video id="videoElement" autoplay playsinline></video>
+                    <div class="overlay">
+                        <div class="scan-line"></div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="startBtn" class="btn primary">Start Camera</button>
+                    <button id="stopBtn" class="btn secondary" disabled>Stop</button>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <div class="result-card">
+                    <h2>Prediction</h2>
+                    <div id="prediction-text" class="prediction-placeholder">Waiting...</div>
+                </div>
+                
+                <div class="stats-card">
+                    <h3>Confidence</h3>
+                    <div class="progress-bar-container">
+                        <div id="confidence-bar" class="progress-bar" style="width: 0%"></div>
+                    </div>
+                    <span id="confidence-text">0%</span>
+                </div>
+
+                <div class="status-log">
+                    <h3>System Status</h3>
+                    <p id="status-text">Ready to initialize...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
